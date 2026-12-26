@@ -133,7 +133,7 @@ export default function ProjektyPage() {
         title={<>Naše<br />projekty.</>}
         lead="Prezrite si výber našich najlepších prác z oblasti vývoja, dizajnu a marketingu. Každý projekt je príbeh úspechu."
         wordmark="Projekty"
-        panelLabel="Čo v portfóliu nájdeš"
+        panelLabel="Čo v portfóliu nájdete"
         panelItems={["Weby & e-shopy", "Kampane & reklamy", "Brand identity", "Social media produkcia"]}
       />
 
@@ -250,7 +250,7 @@ export default function ProjektyPage() {
                 Galéria vizuálov.
               </h2>
               <p className="mt-5 text-sm md:text-base leading-relaxed text-black/55 max-w-xl">
-                Social ads, print a brand. Klikni na vizuál a pozri ho naplno.
+                Social ads, print a brand. Kliknite na vizuál a pozrite si ho naplno.
               </p>
             </Reveal>
             {activeFilter !== "design" && designWorks.length > DESIGN_PREVIEW_COUNT && (
@@ -288,7 +288,7 @@ export default function ProjektyPage() {
               Kampane,<br />ktoré predávajú.
             </h2>
             <p className="mt-5 text-sm md:text-base leading-relaxed text-[#BAFF57]/60 max-w-xl">
-              Stratégia, produkcia, reklamy a reporting. Klikni na klienta a pozri si čísla, postup a kreatívy z kampane.
+              Stratégia, produkcia, reklamy a reporting. Kliknite na klienta a pozrite si čísla, postup a kreatívy z kampane.
             </p>
           </Reveal>
           <Reveal delay={120}>

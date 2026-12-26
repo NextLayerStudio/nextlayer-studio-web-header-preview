@@ -28,11 +28,11 @@ export default function TerminForm() {
 
   function validate(): boolean {
     const next: Record<string, string> = {};
-    if (values.user_name.trim().length < 2) next.user_name = "Zadaj svoje meno.";
+    if (values.user_name.trim().length < 2) next.user_name = "Zadajte svoje meno.";
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.user_email.trim()))
-      next.user_email = "Zadaj platný e-mail.";
-    if (!values.date) next.date = "Vyber preferovaný dátum.";
-    if (!values.service) next.service = "Vyber, o akú službu máš záujem.";
+      next.user_email = "Zadajte platný e-mail.";
+    if (!values.date) next.date = "Vyberte preferovaný dátum.";
+    if (!values.service) next.service = "Vyberte, o akú službu máte záujem.";
     setErrors(next);
     return Object.keys(next).length === 0;
   }
@@ -116,8 +116,8 @@ export default function TerminForm() {
             Ešte pár otázok pred konzultáciou
           </h1>
           <p className="text-[#BAFF57]/55 text-sm mb-9">
-            Vďaka za kontakt cez Facebook. Aby sme sa vedeli na hovor pripraviť, vyber si termín
-            a povedz nám niečo o sebe — zaberie to menej než minútu.
+            Vďaka za kontakt cez Facebook. Aby sme sa vedeli na hovor pripraviť, vyberte si termín
+            a povedzte nám niečo o sebe — zaberie to menej než minútu.
           </p>
 
           <form ref={formRef} onSubmit={handleSubmit} noValidate className="space-y-6">
@@ -233,7 +233,7 @@ export default function TerminForm() {
 
             {submitError && (
               <div className="border border-red-500/50 bg-red-500/10 text-red-300 px-4 py-3 text-sm">
-                Nepodarilo sa odoslať. Skús to znova, alebo nám napíš priamo na{" "}
+                Nepodarilo sa odoslať. Skúste to znova alebo nám napíšte priamo na{" "}
                 <a href="mailto:team@nextlayer.studio" className="underline">
                   team@nextlayer.studio
                 </a>
@@ -260,7 +260,7 @@ export default function TerminForm() {
             </button>
 
             <p className="text-[#BAFF57]/35 text-xs leading-relaxed">
-              Odoslaním súhlasíš so spracovaním údajov za účelom kontaktovania.{" "}
+              Odoslaním súhlasíte so spracovaním údajov za účelom kontaktovania.{" "}
               <Link href="/ochrana-sukromia" className="underline hover:text-[#BAFF57]/60">
                 Ochrana údajov
               </Link>

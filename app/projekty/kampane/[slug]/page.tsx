@@ -207,9 +207,9 @@ export default async function KampanDetailPage({ params }: { params: Promise<Par
 
       <PageCta
         num="05"
-        eyebrow="Tvoja kampaň"
-        title={<>Chceš podobné<br />výsledky?</>}
-        lead="Ozvi sa nám. Pripravíme kampaň na mieru — stratégiu, produkciu aj reklamy."
+        eyebrow="Vaša kampaň"
+        title={<>Chcete podobné<br />výsledky?</>}
+        lead="Ozvite sa nám. Pripravíme kampaň na mieru — stratégiu, produkciu aj reklamy."
         ghost="KAMPAŇ"
       />
 

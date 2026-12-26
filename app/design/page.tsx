@@ -78,7 +78,7 @@ export default function DesignPage() {
         title={<>Dizajn podľa<br />najnovších trendov.</>}
         lead="Napredujeme vo svete dizajnu a kreativity. Naše produkty razia cestu v modernom digitálnom svete — od identity značky až po hotové rozhranie."
         wordmark="Design"
-        panelLabel="Čo pre teba tvoríme"
+        panelLabel="Čo pre vás tvoríme"
         panelItems={["UI/UX dizajn", "Brand identity", "Graphic design", "Web design"]}
       />
 

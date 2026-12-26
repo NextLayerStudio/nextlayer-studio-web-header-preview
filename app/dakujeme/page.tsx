@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Ďakujeme — ozveme sa do 24 hodín | NextLayer Studio",
-  description: "Tvoj dopyt sme prijali. Ozveme sa do 24 hodín.",
+  description: "Váš dopyt sme prijali. Ozveme sa do 24 hodín.",
   robots: { index: false, follow: false },
 };
 
@@ -41,15 +41,15 @@ export default function DakujemePage() {
           </h1>
 
           <p className="text-base sm:text-lg text-black/70 leading-relaxed mb-4">
-            Tvoju správu sme dostali. Pozrieme sa na tvoju firmu a sociálne siete ešte pred hovorom,
-            aby sme ti vedeli povedať niečo konkrétne — nie všeobecné frázy.
+            Vašu správu sme dostali. Pozrieme sa na vašu firmu a sociálne siete ešte pred hovorom,
+            aby sme vám vedeli povedať niečo konkrétne — nie všeobecné frázy.
           </p>
           <p className="text-base sm:text-lg text-black/70 leading-relaxed mb-10">
-            Ak to súri, napíš nám priamo na{" "}
+            Ak to súri, napíšte nám priamo na{" "}
             <a href="mailto:team@nextlayer.studio" className="underline font-medium hover:opacity-70">
               team@nextlayer.studio
             </a>{" "}
-            alebo zavolaj na{" "}
+            alebo zavolajte na{" "}
             <a href="tel:+421902238309" className="underline font-medium hover:opacity-70">
               +421&nbsp;902&nbsp;238&nbsp;309
             </a>
@@ -58,7 +58,7 @@ export default function DakujemePage() {
 
           <div className="border-t border-black/15 pt-8">
             <p className="text-black/40 text-xs uppercase tracking-widest font-mono mb-4">
-              Kým čakáš
+              Kým čakáte
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a
@@ -67,7 +67,7 @@ export default function DakujemePage() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 border border-black/30 px-6 py-3 text-sm uppercase tracking-wider hover:bg-black hover:text-[#BAFF57] transition-colors"
               >
-                Pozri našu prácu na Instagrame
+                Pozrite si našu prácu na Instagrame
               </a>
               <Link
                 href="/projekty"

@@ -14,22 +14,22 @@ const steps = [
   {
     num: "01",
     title: "Nastavíme reklamu",
-    desc: "Pripravíme reklamu na Facebooku a Instagrame (aj na Googli, ak chceš) a formulár, cez ktorý ti zákazníci pošlú dopyt.",
+    desc: "Pripravíme reklamu na Facebooku a Instagrame (aj na Googli, ak chcete) a formulár, cez ktorý vám zákazníci pošlú dopyt.",
   },
   {
     num: "02",
-    title: "Pošleš nám fotky a videá z práce",
+    title: "Pošlete nám fotky a videá z práce",
     desc: "Stačí pár fotiek alebo krátkych videí z mobilu, napríklad z hotových zákaziek. Reklamy z nich spravíme my.",
   },
   {
     num: "03",
-    title: "Dopyty ti chodia na mobil",
-    desc: "Každý nový dopyt ti príde na e-mail do pár minút, s menom, telefónom aj tým, čo zákazník potrebuje. Ozveš sa mu skôr ako konkurencia.",
+    title: "Dopyty vám chodia na mobil",
+    desc: "Každý nový dopyt vám príde na e-mail do pár minút, s menom, telefónom aj tým, čo zákazník potrebuje. Ozvete sa mu skôr ako konkurencia.",
   },
   {
     num: "04",
-    title: "Každý mesiac vidíš výsledok",
-    desc: "Report ti povie, koľko dopytov prišlo a koľko stál jeden. Ty nám povieš, ktoré dopyty boli dobré, a podľa toho reklamu ladíme, aby chodili lepší zákazníci.",
+    title: "Každý mesiac vidíte výsledok",
+    desc: "Report vám povie, koľko dopytov prišlo a koľko stál jeden. Vy nám poviete, ktoré dopyty boli dobré, a podľa toho reklamu ladíme, aby chodili lepší zákazníci.",
   },
 ];
 
@@ -59,11 +59,11 @@ export default function MarketingPage() {
       <PageHero
         num="02"
         eyebrow="Systém na dopyty"
-        title={<>Systém, ktorý ti<br />prináša dopyty.</>}
-        lead="Takto získavame zákazníkov pre firmy: reklama na Facebooku, Instagrame a Googli, dopyty na mobil do pár minút a každý mesiac jasný report. Fotky a videá z práce nám pošleš z mobilu."
+        title={<>Systém, ktorý vám<br />prináša dopyty.</>}
+        lead="Takto získavame zákazníkov pre firmy: reklama na Facebooku, Instagrame a Googli, dopyty na mobil do pár minút a každý mesiac jasný report. Fotky a videá z práce nám pošlete z mobilu."
         wordmark="Dopyty"
         panelLabel="Od 290 € mesačne"
-        panelItems={["Reklama na FB, IG a Google", "Dopyty na mobil do pár minút", "Mesačný report", "Reklamy z tvojich fotiek a videí"]}
+        panelItems={["Reklama na FB, IG a Google", "Dopyty na mobil do pár minút", "Mesačný report", "Reklamy z vašich fotiek a videí"]}
         ctaLabel="Ako to funguje"
         ctaHref="#ako"
       />
@@ -76,7 +76,7 @@ export default function MarketingPage() {
             <div className="w-8 h-px bg-black"></div>
             <span className="text-black/50 text-xs uppercase tracking-widest font-mono">Ako to funguje</span>
           </div>
-          <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold leading-none">4 kroky.<br />Ty riešiš len zákazníkov.</h2>
+          <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold leading-none">4 kroky.<br />Vy riešite len zákazníkov.</h2>
         </Reveal>
 
         <Reveal className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
@@ -98,7 +98,7 @@ export default function MarketingPage() {
               <span className="text-[#BAFF57] text-xs uppercase tracking-widest font-mono">Cena</span>
               <h2 className="mt-4 text-3xl md:text-5xl font-bold leading-[0.95] tracking-tight">Jasná cena,<br /><span className="text-[#BAFF57]">žiadne prekvapenia.</span></h2>
               <p className="mt-5 text-sm md:text-base text-white/65 max-w-xl">
-                Facebook + Instagram za 290 € mesačne, s Googlom za 390 € mesačne. K tomu jednorazové nastavenie. Rozpočet na reklamu platíš priamo Facebooku / Googlu, odporúčame aspoň 150 € mesačne.
+                Facebook + Instagram za 290 € mesačne, s Googlom za 390 € mesačne. K tomu jednorazové nastavenie. Rozpočet na reklamu platíte priamo Facebooku / Googlu, odporúčame aspoň 150 € mesačne.
               </p>
             </div>
             <div className="lg:col-span-5 lg:border-l lg:border-white/15 lg:pl-12">
@@ -133,7 +133,7 @@ export default function MarketingPage() {
               <span className="text-black/50 text-xs uppercase tracking-widest font-mono">Ukážky reklám</span>
             </div>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold leading-none">Reálne výstupy.</h2>
-            <p className="mt-4 text-sm md:text-base text-black/55 max-w-xl">Klikni na video a pozri ho naplno.</p>
+            <p className="mt-4 text-sm md:text-base text-black/55 max-w-xl">Kliknite na video a pozrite si ho naplno.</p>
           </div>
           <Link href="/projekty" className="inline-flex items-center gap-2 bg-black text-[#BAFF57] px-5 py-3 text-xs uppercase tracking-wider hover:bg-white hover:text-black transition-colors shrink-0">
             Všetky projekty

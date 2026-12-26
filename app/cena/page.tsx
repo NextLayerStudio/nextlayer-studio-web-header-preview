@@ -17,23 +17,23 @@ const mainVariants = [
     name: "+ Google",
     monthly: 390,
     once: 390,
-    extra: ["Google reklama pre ľudí, ktorí ťa práve hľadajú", "Dopytový radar v cene"],
+    extra: ["Google reklama pre ľudí, ktorí vás práve hľadajú", "Dopytový radar v cene"],
   },
 ];
 
 const mainIncludes = [
   "Úvodné online stretnutie zadarmo, ešte pred zmluvou",
   "Nastavíme reklamu a formulár na dopyty",
-  "Reklamy pripravíme z tvojich fotiek a videí z mobilu",
-  "Každý nový dopyt ti príde na mobil do pár minút",
-  "Reklamu ladíme podľa tvojej spätnej väzby, ktoré dopyty boli dobré",
-  "Každý mesiac podrobný report: koľko dopytov prišlo, koľko stál jeden a čo sme pre teba urobili",
+  "Reklamy pripravíme z vašich fotiek a videí z mobilu",
+  "Každý nový dopyt vám príde na mobil do pár minút",
+  "Reklamu ladíme podľa vašej spätnej väzby, ktoré dopyty boli dobré",
+  "Každý mesiac podrobný report: koľko dopytov prišlo, koľko stál jeden a čo sme pre vás urobili",
 ];
 
 const forYou = [
-  "Máš firmu, ktorá žije zo zákaziek alebo objednávok",
-  "Vieš nám raz za mesiac poslať pár fotiek alebo videí z práce a povedať, ktoré dopyty boli dobré",
-  "Na reklamu vieš dať aspoň 150 € mesačne (platíš priamo Facebooku / Googlu)",
+  "Máte firmu, ktorá žije zo zákaziek alebo objednávok",
+  "Viete nám raz za mesiac poslať pár fotiek alebo videí z práce a povedať, ktoré dopyty boli dobré",
+  "Na reklamu viete dať aspoň 150 € mesačne (platíte priamo Facebooku / Googlu)",
 ];
 
 const ArrowIcon = () => (
@@ -52,11 +52,11 @@ export default function CenaPage() {
         activeNav="cena"
         num="05"
         eyebrow="Cenník"
-        title={<>Reklama, ktorá ti<br />prináša dopyty.</>}
-        lead="Nastavíme ti reklamu na Facebooku, Instagrame a Googli. Nové dopyty ti chodia na mobil do pár minút. Ty sa staráš len o zákazníkov."
+        title={<>Reklama, ktorá<br />prináša dopyty.</>}
+        lead="Nastavíme vám reklamu na Facebooku, Instagrame a Googli. Nové dopyty vám chodia na mobil do pár minút. Vy sa staráte len o zákazníkov."
         wordmark="Cena"
         panelLabel="Od 290 € mesačne"
-        panelItems={["Reklama na FB, IG a Google", "Dopyty na mobil do pár minút", "Mesačný report", "Reklamy z tvojich fotiek a videí"]}
+        panelItems={["Reklama na FB, IG a Google", "Dopyty na mobil do pár minút", "Mesačný report", "Reklamy z vašich fotiek a videí"]}
         ctaLabel="Pozrieť cenu"
         ctaHref="#cena"
       />
@@ -104,8 +104,8 @@ export default function CenaPage() {
                 </p>
                 <p className="mt-3 text-[10px] md:text-xs uppercase tracking-widest font-mono text-white/50">mesačne</p>
                 <p className="mt-4 text-sm text-white/70">+ {v.once} € jednorazovo za nastavenie</p>
-                <p className="mt-1 text-xs text-white/45">Platíš mesačne vopred, bez viazanosti. Rozpočet na reklamu platíš priamo Facebooku / Googlu. Ceny sú konečné, nie sme platcami DPH.</p>
-                <p className="mt-3 text-xs text-white/60">Nemáš na webe Meta pixel, Google tag alebo Google Analytics? Nainštalujeme ich za 30 € jednorazovo, aby sme vedeli merať výsledky z viacerých zdrojov.</p>
+                <p className="mt-1 text-xs text-white/45">Platíte mesačne vopred, bez viazanosti. Rozpočet na reklamu platíte priamo Facebooku / Googlu. Ceny sú konečné, nie sme platcami DPH.</p>
+                <p className="mt-3 text-xs text-white/60">Nemáte na webe Meta pixel, Google tag alebo Google Analytics? Nainštalujeme ich za 30 € jednorazovo, aby sme vedeli merať výsledky z viacerých zdrojov.</p>
 
                 <Link href="/marketing#dopyt" className="mt-8 lg:mt-auto inline-flex items-center justify-between gap-3 bg-[#BAFF57] text-black uppercase px-6 py-4 text-xs tracking-wider hover:bg-white transition-colors">
                   Chcem viac dopytov
@@ -114,9 +114,9 @@ export default function CenaPage() {
               </div>
             </div>
 
-            {/* rýchly filter: je to pre teba? */}
+            {/* rýchly filter: je to pre vás? */}
             <div className="mt-10 pt-8 border-t border-white/15">
-              <p className="text-[10px] md:text-xs uppercase tracking-widest font-mono text-white/50">Je to pre teba, ak:</p>
+              <p className="text-[10px] md:text-xs uppercase tracking-widest font-mono text-white/50">Je to pre vás, ak:</p>
               <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-4">
                 {forYou.map((item) => (
                   <p key={item} className="flex gap-3 text-sm leading-relaxed text-white/80">
@@ -132,9 +132,9 @@ export default function CenaPage() {
 
       <PageCta
         num="03"
-        eyebrow="Máš otázku?"
-        title={<>Napíš nám,<br />poradíme ti.</>}
-        lead="Napíš nám, čo robíš a koľko zákaziek by si chcel navyše. Do 24 hodín ti povieme, koľko dopytov ti reklama vie priniesť."
+        eyebrow="Máte otázku?"
+        title={<>Napíšte nám,<br />poradíme vám.</>}
+        lead="Napíšte nám, čo robíte a koľko zákaziek by ste chceli navyše. Do 24 hodín vám povieme, koľko dopytov vám reklama vie priniesť."
         ghost="CENA"
       />
 

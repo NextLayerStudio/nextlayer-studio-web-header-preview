@@ -98,7 +98,7 @@ export default function DevelopmentPage() {
         title={<>Softvérové riešenia<br />na mieru.</>}
         lead="Vytvárame moderné webové aplikácie, e-shopy a digitálne riešenia na mieru. Používame najnovšie technológie pre maximálny výkon a škálovateľnosť."
         wordmark="Development"
-        panelLabel="Čo pre teba staviame"
+        panelLabel="Čo pre vás staviame"
         panelItems={["Web & e-shop", "UI/UX dizajn", "Brand identity", "Údržba & optimalizácia"]}
       />
 
@@ -218,7 +218,7 @@ export default function DevelopmentPage() {
               Moderný stack.<br />Žiadne kompromisy.
             </h2>
             <p className="mt-7 text-sm md:text-base leading-relaxed md:leading-[1.8] text-[#BAFF57]/60 max-w-xl">
-              Staviame na nástrojoch, ktoré sa dajú udržiavať aj o päť rokov. Rýchle načítanie, čistý kód a architektúra, ktorá znesie rast tvojho biznisu.
+              Staviame na nástrojoch, ktoré sa dajú udržiavať aj o päť rokov. Rýchle načítanie, čistý kód a architektúra, ktorá znesie rast vášho biznisu.
             </p>
             <div className="mt-9 grid grid-cols-2 gap-4">
               {[

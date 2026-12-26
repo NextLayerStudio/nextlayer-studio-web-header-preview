@@ -42,46 +42,46 @@ export default function OchranaSukromia() {
             <ul className="list-none space-y-2 mb-3 pl-4">
               <li className="flex gap-3"><span className="text-[#BAFF57]/30">—</span>meno a priezvisko,</li>
               <li className="flex gap-3"><span className="text-[#BAFF57]/30">—</span>e-mailovú adresu,</li>
-              <li className="flex gap-3"><span className="text-[#BAFF57]/30">—</span>telefónne číslo (ak ho zadáš),</li>
-              <li className="flex gap-3"><span className="text-[#BAFF57]/30">—</span>názov firmy a odkaz na tvoj web alebo profil na sociálnej sieti (ak ich zadáš),</li>
+              <li className="flex gap-3"><span className="text-[#BAFF57]/30">—</span>telefónne číslo (ak ho zadáte),</li>
+              <li className="flex gap-3"><span className="text-[#BAFF57]/30">—</span>názov firmy a odkaz na váš web alebo profil na sociálnej sieti (ak ich zadáte),</li>
               <li className="flex gap-3"><span className="text-[#BAFF57]/30">—</span>obsah správy (dobrovoľne zadaný text).</li>
             </ul>
-            <p className="mb-3"><strong className="text-[#BAFF57]/90">Formuláre v reklamách na Facebooku a Instagrame.</strong> Ak vyplníš formulár priamo v našej reklame (napr. &bdquo;3 nápady na videá pre vašu firmu zadarmo&ldquo;), formulár technicky prevádzkuje spoločnosť Meta a údaje, ktoré do neho zadáš, nám odovzdá. Použijeme ich len na to, aby sme ti poslali sľúbené nápady, odpovedali na tvoj dopyt a prípadne ti zavolali alebo napísali s ponukou spolupráce.</p>
-            <p className="mb-3">Ak si udelíš súhlas s marketingovými cookies (bod 6), pri odoslaní formulára na webe spracúvame aj technické identifikátory potrebné na meranie reklamy (cookies <span className="font-mono text-xs">_fbp</span> a <span className="font-mono text-xs">_fbc</span>, IP adresu a údaj o prehliadači) a e-mail a telefón v pseudonymizovanej (hašovanej) podobe, ktoré odovzdávame spoločnosti Meta na priradenie dopytu ku kampani.</p>
+            <p className="mb-3"><strong className="text-[#BAFF57]/90">Formuláre v reklamách na Facebooku a Instagrame.</strong> Ak vyplníte formulár priamo v našej reklame (napr. &bdquo;3 nápady na videá pre vašu firmu zadarmo&ldquo;), formulár technicky prevádzkuje spoločnosť Meta a údaje, ktoré do neho zadáte, nám odovzdá. Použijeme ich len na to, aby sme vám poslali sľúbené nápady, odpovedali na váš dopyt a prípadne vám zavolali alebo napísali s ponukou spolupráce.</p>
+            <p className="mb-3">Ak udelíte súhlas s marketingovými cookies (bod 6), pri odoslaní formulára na webe spracúvame aj technické identifikátory potrebné na meranie reklamy (cookies <span className="font-mono text-xs">_fbp</span> a <span className="font-mono text-xs">_fbc</span>, IP adresu a údaj o prehliadači) a e-mail a telefón v pseudonymizovanej (hašovanej) podobe, ktoré odovzdávame spoločnosti Meta na priradenie dopytu ku kampani.</p>
             <p>Bez udeleného marketingového súhlasu sa žiadne sledovacie identifikátory nezbierajú ani neodosielajú.</p>
           </section>
 
           <section>
             <h2 className="text-[#BAFF57] text-lg font-bold uppercase tracking-wider mb-4">3. Účel a právny základ spracovania</h2>
-            <p className="mb-3">Osobné údaje z kontaktných formulárov spracúvame za účelom <strong className="text-[#BAFF57]/90">odpovedania na tvoj dopyt a prípadného nadviazania obchodnej spolupráce</strong>.</p>
+            <p className="mb-3">Osobné údaje z kontaktných formulárov spracúvame za účelom <strong className="text-[#BAFF57]/90">odpovedania na váš dopyt a prípadného nadviazania obchodnej spolupráce</strong>.</p>
             <p>Právnym základom spracovania je čl. 6 ods. 1 písm. b) nariadenia GDPR — spracúvanie je nevyhnutné na prijatie opatrení pred uzatvorením zmluvy, resp. čl. 6 ods. 1 písm. f) — oprávnený záujem prevádzkovateľa na komunikáciu s potenciálnymi klientmi.</p>
           </section>
 
           <section>
             <h2 className="text-[#BAFF57] text-lg font-bold uppercase tracking-wider mb-4">4. Doba uchovávania</h2>
-            <p>Osobné údaje z kontaktných formulárov uchováme po dobu nevyhnutnú na vybavenie tvojho dopytu, najviac však 2 roky od jeho prijatia. Ak dôjde k uzatvoreniu zmluvného vzťahu, údaje sa spracúvajú po dobu trvania zmluvy a ďalej v súlade s účtovnými a daňovými predpismi (spravidla 5–10 rokov).</p>
+            <p>Osobné údaje z kontaktných formulárov uchováme po dobu nevyhnutnú na vybavenie vášho dopytu, najviac však 2 roky od jeho prijatia. Ak dôjde k uzatvoreniu zmluvného vzťahu, údaje sa spracúvajú po dobu trvania zmluvy a ďalej v súlade s účtovnými a daňovými predpismi (spravidla 5–10 rokov).</p>
           </section>
 
           <section>
             <h2 className="text-[#BAFF57] text-lg font-bold uppercase tracking-wider mb-4">5. Príjemcovia a sprostredkovatelia</h2>
             <p className="mb-3">Odosielanie správ cez kontaktný formulár je zabezpečené prostredníctvom služby <strong className="text-[#BAFF57]/90">Resend</strong> (Resend, Inc., resend.com), ktorá plní úlohu sprostredkovateľa v zmysle GDPR pri doručení e-mailu na team@nextlayer.studio.</p>
             <p className="mb-3">Prevádzku a hosting stránky zabezpečuje <strong className="text-[#BAFF57]/90">Vercel Inc.</strong> (USA), vrátane nástroja Vercel Analytics na anonymnú štatistiku návštevnosti bez cookies.</p>
-            <p className="mb-3">Formuláre v reklamách na Facebooku a Instagrame prevádzkuje a údaje z nich nám odovzdáva <strong className="text-[#BAFF57]/90">Meta Platforms Ireland Ltd.</strong> (Írsko). Ak si udelíš marketingový súhlas (bod 6), príjemcami pseudonymizovaných údajov o návštevách a odoslaných formulároch sú Meta Platforms Ireland Ltd. a <strong className="text-[#BAFF57]/90">Google Ireland Ltd.</strong> (Írsko), prípadne ich materské spoločnosti v USA. Prenos do USA je krytý štandardnými zmluvnými doložkami a rámcom EU–US Data Privacy Framework.</p>
-            <p>Osobné údaje nepredávame. K údajom majú prístup len osoby v rámci spoločnosti NextLayer Studio s.r.o. nevyhnutné pre spracovanie tvojho dopytu.</p>
+            <p className="mb-3">Formuláre v reklamách na Facebooku a Instagrame prevádzkuje a údaje z nich nám odovzdáva <strong className="text-[#BAFF57]/90">Meta Platforms Ireland Ltd.</strong> (Írsko). Ak udelíte marketingový súhlas (bod 6), príjemcami pseudonymizovaných údajov o návštevách a odoslaných formulároch sú Meta Platforms Ireland Ltd. a <strong className="text-[#BAFF57]/90">Google Ireland Ltd.</strong> (Írsko), prípadne ich materské spoločnosti v USA. Prenos do USA je krytý štandardnými zmluvnými doložkami a rámcom EU–US Data Privacy Framework.</p>
+            <p>Osobné údaje nepredávame. K údajom majú prístup len osoby v rámci spoločnosti NextLayer Studio s.r.o. nevyhnutné pre spracovanie vášho dopytu.</p>
           </section>
 
           <section>
             <h2 className="text-[#BAFF57] text-lg font-bold uppercase tracking-wider mb-4">6. Cookies a sledovacie technológie</h2>
-            <p className="mb-3"><strong className="text-[#BAFF57]/90">Nevyhnutné funkčné cookies.</strong> Používame ich na základné fungovanie stránky, napr. na uloženie tvojej voľby ohľadom cookies. Nevyžadujú tvoj súhlas podľa zákona č. 452/2021 Z. z. o elektronických komunikáciách.</p>
+            <p className="mb-3"><strong className="text-[#BAFF57]/90">Nevyhnutné funkčné cookies.</strong> Používame ich na základné fungovanie stránky, napr. na uloženie vašej voľby ohľadom cookies. Nevyžadujú váš súhlas podľa zákona č. 452/2021 Z. z. o elektronických komunikáciách.</p>
             <p className="mb-3"><strong className="text-[#BAFF57]/90">Anonymná štatistika návštevnosti.</strong> Vercel Analytics meria návštevnosť bez cookies a bez identifikácie jednotlivých návštevníkov.</p>
-            <p className="mb-3"><strong className="text-[#BAFF57]/90">Marketingové nástroje (len s tvojím súhlasom).</strong> Ak v cookie lište klikneš &bdquo;Prijať&ldquo;, aktivujeme <strong className="text-[#BAFF57]/90">Meta Pixel</strong> a <strong className="text-[#BAFF57]/90">Meta Conversions API</strong> spoločnosti Meta a <strong className="text-[#BAFF57]/90">Google Ads</strong> (prípadne Google Analytics) spoločnosti Google. Slúžia na meranie účinnosti našich reklám (koľko ľudí po kliknutí na reklamu odoslalo formulár) a na zobrazovanie reklám ľuďom, ktorí našu stránku navštívili. Ukladajú sa cookies týchto služieb (napr. <span className="font-mono text-xs">_fbp</span>, <span className="font-mono text-xs">_fbc</span>, <span className="font-mono text-xs">_gcl_au</span>) s dobou platnosti spravidla do 90 dní. Právnym základom je tvoj súhlas podľa čl. 6 ods. 1 písm. a) GDPR.</p>
-            <p className="mb-3">Súhlas môžeš kedykoľvek odvolať vymazaním cookies v prehliadači alebo nás kontaktuj na team@nextlayer.studio. Do udelenia súhlasu sa Meta Pixel nenačíta. Google tag používa režim súhlasu (Consent Mode v2): kým súhlas nedáš, neukladá žiadne cookies a Google dostáva len anonymné signály bez cookies a bez identifikátorov, z ktorých odhaduje počet konverzií. Cookies Google sa uložia až po kliknutí na &bdquo;Prijať&ldquo;.</p>
+            <p className="mb-3"><strong className="text-[#BAFF57]/90">Marketingové nástroje (len s vaším súhlasom).</strong> Ak v cookie lište kliknete &bdquo;Prijať&ldquo;, aktivujeme <strong className="text-[#BAFF57]/90">Meta Pixel</strong> a <strong className="text-[#BAFF57]/90">Meta Conversions API</strong> spoločnosti Meta a <strong className="text-[#BAFF57]/90">Google Ads</strong> (prípadne Google Analytics) spoločnosti Google. Slúžia na meranie účinnosti našich reklám (koľko ľudí po kliknutí na reklamu odoslalo formulár) a na zobrazovanie reklám ľuďom, ktorí našu stránku navštívili. Ukladajú sa cookies týchto služieb (napr. <span className="font-mono text-xs">_fbp</span>, <span className="font-mono text-xs">_fbc</span>, <span className="font-mono text-xs">_gcl_au</span>) s dobou platnosti spravidla do 90 dní. Právnym základom je váš súhlas podľa čl. 6 ods. 1 písm. a) GDPR.</p>
+            <p className="mb-3">Súhlas môžete kedykoľvek odvolať vymazaním cookies v prehliadači alebo nás kontaktujte na team@nextlayer.studio. Do udelenia súhlasu sa Meta Pixel nenačíta. Google tag používa režim súhlasu (Consent Mode v2): kým súhlas nedáte, neukladá žiadne cookies a Google dostáva len anonymné signály bez cookies a bez identifikátorov, z ktorých odhaduje počet konverzií. Cookies Google sa uložia až po kliknutí na &bdquo;Prijať&ldquo;.</p>
             <p>Zásady spracovania údajov: Meta &ndash; <span className="text-[#BAFF57]/90">facebook.com/privacy/policy</span>, Google &ndash; <span className="text-[#BAFF57]/90">policies.google.com/privacy</span>.</p>
           </section>
 
           <section>
-            <h2 className="text-[#BAFF57] text-lg font-bold uppercase tracking-wider mb-4">7. Tvoje práva</h2>
-            <p className="mb-3">Ako dotknutá osoba máš právo:</p>
+            <h2 className="text-[#BAFF57] text-lg font-bold uppercase tracking-wider mb-4">7. Vaše práva</h2>
+            <p className="mb-3">Ako dotknutá osoba máte právo:</p>
             <ul className="list-none space-y-2 mb-3 pl-4">
               <li className="flex gap-3"><span className="text-[#BAFF57]/30">—</span><strong className="text-[#BAFF57]/80">na prístup</strong> k svojim osobným údajom,</li>
               <li className="flex gap-3"><span className="text-[#BAFF57]/30">—</span><strong className="text-[#BAFF57]/80">na opravu</strong> nesprávnych alebo neúplných údajov,</li>
@@ -91,12 +91,12 @@ export default function OchranaSukromia() {
               <li className="flex gap-3"><span className="text-[#BAFF57]/30">—</span><strong className="text-[#BAFF57]/80">namietať</strong> voči spracovaniu na základe oprávneného záujmu,</li>
               <li className="flex gap-3"><span className="text-[#BAFF57]/30">—</span><strong className="text-[#BAFF57]/80">podať sťažnosť</strong> na Úrad na ochranu osobných údajov SR (uoou.sk).</li>
             </ul>
-            <p>Na uplatnenie svojich práv nás kontaktuj na adrese team@nextlayer.studio.</p>
+            <p>Na uplatnenie svojich práv nás kontaktujte na adrese team@nextlayer.studio.</p>
           </section>
 
           <section>
             <h2 className="text-[#BAFF57] text-lg font-bold uppercase tracking-wider mb-4">8. Bezpečnosť</h2>
-            <p>Prijali sme primerané technické a organizačné opatrenia na ochranu tvojich osobných údajov pred neoprávneným prístupom, zmenami, zverejnením alebo zničením. Komunikácia na stránke je šifrovaná protokolom HTTPS.</p>
+            <p>Prijali sme primerané technické a organizačné opatrenia na ochranu vašich osobných údajov pred neoprávneným prístupom, zmenami, zverejnením alebo zničením. Komunikácia na stránke je šifrovaná protokolom HTTPS.</p>
           </section>
 
           <section>

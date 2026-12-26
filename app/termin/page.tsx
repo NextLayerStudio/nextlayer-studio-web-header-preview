@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import TerminForm from "./TerminForm";
 
 export const metadata: Metadata = {
-  title: "Vyber si termín — NextLayer Studio",
-  description: "Dohodni si termín bezplatnej konzultácie s NextLayer Studio.",
+  title: "Vyberte si termín — NextLayer Studio",
+  description: "Dohodnite si termín bezplatnej konzultácie s NextLayer Studio.",
   robots: { index: false, follow: false },
 };
 

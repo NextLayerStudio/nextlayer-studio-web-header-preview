@@ -25,7 +25,7 @@ export default function KampanePage() {
         num="06"
         eyebrow="Projekty · Kampane"
         title={<>Kampane,<br />ktoré predávajú.</>}
-        lead="Výber kampaní, ktoré sme pre klientov pripravili od stratégie až po reporting. Klikni na klienta a pozri si čísla, postup aj reklamy, ktoré v kampani bežali."
+        lead="Výber kampaní, ktoré sme pre klientov pripravili od stratégie až po reporting. Kliknite na klienta a pozrite si čísla, postup aj reklamy, ktoré v kampani bežali."
         wordmark="Kampane"
         panelLabel="Klienti"
         panelItems={campaigns.map((c) => c.client)}
@@ -116,9 +116,9 @@ export default function KampanePage() {
 
       <PageCta
         num="07"
-        eyebrow="Tvoja kampaň"
-        title={<>Chceš takéto<br />čísla aj ty?</>}
-        lead="Povedz nám, čo chceš dosiahnuť. Navrhneme kampaň od stratégie cez produkciu až po reklamy a reporting."
+        eyebrow="Vaša kampaň"
+        title={<>Chcete takéto<br />čísla aj vy?</>}
+        lead="Povedzte nám, čo chcete dosiahnuť. Navrhneme kampaň od stratégie cez produkciu až po reklamy a reporting."
         ghost="KAMPANE"
       />
 

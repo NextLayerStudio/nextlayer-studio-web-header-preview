@@ -79,13 +79,13 @@ export default function ConsultationLanding() {
 
   function validate(): boolean {
     const next: Record<string, string> = {};
-    if (values.user_name.trim().length < 2) next.user_name = "Zadaj svoje meno.";
+    if (values.user_name.trim().length < 2) next.user_name = "Zadajte svoje meno.";
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.user_email.trim()))
-      next.user_email = "Zadaj platný e-mail.";
+      next.user_email = "Zadajte platný e-mail.";
     // Telefón a firma sú nepovinné – nižšia bariéra pri prvom kontakte z reklamy.
     // Ak ich niekto vyplní, aspoň skontrolujeme, že to vyzerá zmysluplne.
     if (values.user_phone.trim() && values.user_phone.replace(/[^0-9]/g, "").length < 9)
-      next.user_phone = "Zadaj platné telefónne číslo, alebo pole nechaj prázdne.";
+      next.user_phone = "Zadajte platné telefónne číslo alebo pole nechajte prázdne.";
     setErrors(next);
     return Object.keys(next).length === 0;
   }
@@ -212,14 +212,14 @@ export default function ConsultationLanding() {
         </div>
 
         <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-tight max-w-3xl">
-          Tvoja firma funguje roky.
+          Vaša firma funguje roky.
           <br />
           Online to ale nie je vidieť.
         </h1>
 
         <p className="mt-7 text-base sm:text-lg leading-relaxed text-black/70 max-w-2xl">
           Robíme reklamu, ktorá firmám prináša dopyty. Nastavíme ju na Facebooku, Instagrame aj Googli,
-          dopyty ti chodia na e-mail do pár minút a každý mesiac vidíš, koľko stál jeden.
+          dopyty vám chodia na e-mail do pár minút a každý mesiac vidíte, koľko stál jeden.
         </p>
 
         <div className="mt-9 flex flex-col sm:flex-row items-start sm:items-center gap-4">
@@ -306,15 +306,15 @@ export default function ConsultationLanding() {
               </span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold leading-tight mb-5">
-              Toto ti sadne, ak&nbsp;…
+              Toto vám sadne, ak&nbsp;…
             </h2>
             <ul className="space-y-3">
               {[
-                "tvoja firma funguje aspoň 2 roky a má stálych zákazníkov",
-                "cítiš, že tvoja online prezentácia nezodpovedá úrovni tvojej práce",
-                "nemáš čas ani kapacitu riešiť obsah interne",
-                "predchádzajúce spolupráce boli generické — nič, čo by vystihlo tvoj brand",
-                "rozhoduješ sám a chceš partnera, nie ďalšieho dodávateľa",
+                "vaša firma funguje aspoň 2 roky a má stálych zákazníkov",
+                "cítite, že vaša online prezentácia nezodpovedá úrovni vašej práce",
+                "nemáte čas ani kapacitu riešiť obsah interne",
+                "predchádzajúce spolupráce boli generické — nič, čo by vystihlo váš brand",
+                "rozhodujete sami a chcete partnera, nie ďalšieho dodávateľa",
               ].map((t) => (
                 <li key={t} className="flex gap-3 text-sm sm:text-base text-black/75 leading-relaxed">
                   <span className="text-black/40 shrink-0 mt-1">
@@ -336,15 +336,15 @@ export default function ConsultationLanding() {
               </span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold leading-tight mb-5">
-              Konkrétne dostaneš
+              Konkrétne dostanete
             </h2>
             <ul className="space-y-4">
               {[
-                ["Písomný scenár pred každým natáčaním", "Vieš dopredu, čo vznikne a prečo."],
+                ["Písomný scenár pred každým natáčaním", "Viete dopredu, čo vznikne a prečo."],
                 ["Mesačný plán obsahu", "Témy, formáty a termíny — žiadne postovanie naslepo."],
                 ["In-house produkcia od A po Z", "Kamera, svetlá, zvuk, strih, titulky. Bez subdodávateľov."],
                 ["Mesačný report", "Dosah, engagement, dopyty — čo funguje a čo meníme."],
-                ["Priama komunikácia", "Žiadny account manager medzi vami — riešiš to s ľuďmi, ktorí obsah reálne tvoria."],
+                ["Priama komunikácia", "Žiadny account manager medzi vami — riešite to s ľuďmi, ktorí obsah reálne tvoria."],
               ].map(([title, desc]) => (
                 <li key={title} className="border-l-2 border-black/20 pl-4">
                   <p className="text-sm sm:text-base font-medium">{title}</p>
@@ -366,9 +366,9 @@ export default function ConsultationLanding() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
           {[
-            ["01", "Nezáväzný hovor", "Zistíme, kde si a čo potrebuješ. 20–30 minút, bez prezentácií."],
-            ["02", "Návrh na mieru", "Ak dáva spolupráca zmysel, pošleme konkrétny plán a cenu. Ak nie, povieme ti to na rovinu."],
-            ["03", "Spustíme reklamu", "Nastavíme reklamu a formulár, dopyty ti začnú chodiť na e-mail. Platíš mesačne vopred, bez viazanosti."],
+            ["01", "Nezáväzný hovor", "Zistíme, kde ste a čo potrebujete. 20–30 minút, bez prezentácií."],
+            ["02", "Návrh na mieru", "Ak dáva spolupráca zmysel, pošleme konkrétny plán a cenu. Ak nie, povieme vám to na rovinu."],
+            ["03", "Spustíme reklamu", "Nastavíme reklamu a formulár, dopyty vám začnú chodiť na e-mail. Platíte mesačne vopred, bez viazanosti."],
           ].map(([num, title, desc]) => (
             <div key={num} className="border border-black/15 p-6">
               <span className="text-black/30 text-xs font-mono uppercase tracking-widest">{num}</span>
@@ -392,10 +392,10 @@ export default function ConsultationLanding() {
             </span>
           </div>
           <h2 className="text-2xl sm:text-4xl font-bold leading-tight mb-3">
-            Napíš nám a ozveme sa do 24 hodín
+            Napíšte nám a ozveme sa do 24 hodín
           </h2>
           <p className="text-[#BAFF57]/55 text-sm mb-9">
-            Konzultácia je zadarmo a k ničomu ťa nezaväzuje.
+            Konzultácia je zadarmo a k ničomu vás nezaväzuje.
           </p>
 
           <form ref={formRef} onSubmit={handleSubmit} noValidate className="space-y-6">
@@ -475,7 +475,7 @@ export default function ConsultationLanding() {
 
             <div>
               <label htmlFor="note" className="block text-xs uppercase tracking-wider mb-2 text-[#BAFF57]/70">
-                Čo chceš riešiť? <span className="text-[#BAFF57]/40 normal-case tracking-normal">(nepovinné)</span>
+                Čo chcete riešiť? <span className="text-[#BAFF57]/40 normal-case tracking-normal">(nepovinné)</span>
               </label>
               <textarea
                 id="note"
@@ -484,13 +484,13 @@ export default function ConsultationLanding() {
                 value={values.note}
                 onChange={(e) => update("note", e.target.value)}
                 className={`${fieldClass("note")} resize-none`}
-                placeholder="Krátko o firme a o tom, čo ťa na sociálnych sieťach trápi…"
+                placeholder="Krátko o firme a o tom, čo vás na sociálnych sieťach trápi…"
               />
             </div>
 
             {submitError && (
               <div className="border border-red-500/50 bg-red-500/10 text-red-300 px-4 py-3 text-sm">
-                Nepodarilo sa odoslať. Skús to znova, alebo nám napíš priamo na{" "}
+                Nepodarilo sa odoslať. Skúste to znova alebo nám napíšte priamo na{" "}
                 <a href="mailto:team@nextlayer.studio" className="underline">
                   team@nextlayer.studio
                 </a>
@@ -517,7 +517,7 @@ export default function ConsultationLanding() {
             </button>
 
             <p className="text-[#BAFF57]/35 text-xs leading-relaxed">
-              Odoslaním súhlasíš so spracovaním údajov za účelom kontaktovania.{" "}
+              Odoslaním súhlasíte so spracovaním údajov za účelom kontaktovania.{" "}
               <Link href="/ochrana-sukromia" className="underline hover:text-[#BAFF57]/60">
                 Ochrana údajov
               </Link>
@@ -539,11 +539,11 @@ export default function ConsultationLanding() {
           {[
             [
               "Koľko to stojí?",
-              "Reklama, ktorá prináša dopyty, začína na 290 € mesačne + 290 € jednorazovo za nastavenie. Platíš mesačne vopred, bez viazanosti. Reklamy pripravíme z tvojich fotiek a videí z mobilu. Reklamný rozpočet si platíš priamo Facebooku / Googlu. Podrobnosti nájdeš na nextlayer.studio/cena.",
+              "Reklama, ktorá prináša dopyty, začína na 290 € mesačne + 290 € jednorazovo za nastavenie. Platíte mesačne vopred, bez viazanosti. Reklamy pripravíme z vašich fotiek a videí z mobilu. Reklamný rozpočet si platíte priamo Facebooku / Googlu. Podrobnosti nájdete na nextlayer.studio/cena.",
             ],
             [
               "Musím sa hneď k niečomu zaviazať?",
-              "Nie. Prvý hovor je nezáväzný. Ak spolupráca nedáva zmysel, povieme ti to. Ak áno, pošleme návrh a rozhoduješ sa v pokoji.",
+              "Nie. Prvý hovor je nezáväzný. Ak spolupráca nedáva zmysel, povieme vám to. Ak áno, pošleme návrh a rozhodujete sa v pokoji.",
             ],
             [
               "Odkiaľ ste a s kým pracujete?",
